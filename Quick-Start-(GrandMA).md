@@ -9,8 +9,13 @@
 * If another user is logged in:
 
 > * Press Tools
+
 > <img width="681" alt="Screenshot 2025-04-29 at 12 38 11 PM" src="https://github.com/user-attachments/assets/030f9e88-18ec-4c06-aae8-c1132c322e23" />
+
 > * Press LOGIN
+
+<img width="353" alt="Screenshot 2025-04-29 at 12 41 14 PM" src="https://github.com/user-attachments/assets/fe22e697-6d5c-4843-8eaf-2bf4631f746b" />
+
 
 
 
