@@ -30,7 +30,7 @@
 
 <img width="111" alt="Screenshot 2025-04-29 at 2 04 58 PM" src="https://github.com/user-attachments/assets/a9495f33-aeed-4cb3-a7b6-ccc4169f1090" />
 
-In the middle of the screen is the current page you are on. It should look like the image above
+In the bottom middle of the screen is the current page you are on. It should look like the image above
 
 ## Shutting down the board:
 
