@@ -23,6 +23,9 @@
 
 * You are now logged into the board. The faders you have requested set are located on page one of the faders. To get to page one, press the fader page - until you get to page 1.
 
+<img width="709" alt="Screenshot 2025-04-29 at 12 43 44 PM" src="https://github.com/user-attachments/assets/1884ff6d-b4c0-4836-959d-d8b4ce0f066c" />
+
+
 * Fader names and purpose are displayed on the screen above the faders themselves. 
 
 ## Shutting down the board:
