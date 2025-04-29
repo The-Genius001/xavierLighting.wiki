@@ -6,7 +6,7 @@
 
 * Wait for the console to turn on
 
-* If another user is logged in:
+* If another user is logged in: (no login prompt)
 
 > * Press Tools
 
