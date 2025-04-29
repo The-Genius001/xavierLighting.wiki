@@ -21,12 +21,16 @@
 
 * Otherwise, you will be presented with a login screen, to login, type Guest as the username, and hit enter. (The keyboard is located in the drawer bellow the desk) THERE IS NO PASSWORD FOR THIS ACCOUNT
 
-* You are now logged into the board. The faders you have requested set are located on page one of the faders. To get to page one, press the fader page - until you get to page 1.
+* You are now logged into the board. The faders you have requested set are located on page one of the faders. To get to page one, press the fader page (-) until you get to page 1.
 
 <img width="709" alt="Screenshot 2025-04-29 at 12 43 44 PM" src="https://github.com/user-attachments/assets/1884ff6d-b4c0-4836-959d-d8b4ce0f066c" />
 
 
 * Fader names and purpose are displayed on the screen above the faders themselves. 
+
+<img width="111" alt="Screenshot 2025-04-29 at 2 04 58 PM" src="https://github.com/user-attachments/assets/a9495f33-aeed-4cb3-a7b6-ccc4169f1090" />
+
+In the middle of the screen is the current page you are on. It should look like the image above
 
 ## Shutting down the board:
 
