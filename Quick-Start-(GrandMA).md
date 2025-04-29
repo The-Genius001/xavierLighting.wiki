@@ -9,7 +9,10 @@
 * If another user is logged in:
 
 > * Press Tools
+> <img width="681" alt="Screenshot 2025-04-29 at 12 38 11 PM" src="https://github.com/user-attachments/assets/030f9e88-18ec-4c06-aae8-c1132c322e23" />
 > * Press LOGIN
+
+
 
 * Otherwise, you will be presented with a login screen, to login, type Guest as the username, and hit enter. (The keyboard is located in the drawer bellow the desk) THERE IS NO PASSWORD FOR THIS ACCOUNT
 
