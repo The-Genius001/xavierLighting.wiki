@@ -16,10 +16,13 @@
 
 <img width="353" alt="Screenshot 2025-04-29 at 12 41 14 PM" src="https://github.com/user-attachments/assets/fe22e697-6d5c-4843-8eaf-2bf4631f746b" />
 
+> Now login with the username 'Guest'. There is no password for the guest account.
 
 
 
-* Otherwise, you will be presented with a login screen, to login, type Guest as the username, and hit enter. (The keyboard is located in the drawer bellow the desk) THERE IS NO PASSWORD FOR THIS ACCOUNT
+* Otherwise, you should be logged in as a Guest. If not, and a login prompt pops up, use the username 'Guest'. There is no password for the guest account, leave it blank.
+
+
 
 * You are now logged into the board. The faders you have requested set are located on page one of the faders. To get to page one, press the fader page (-) until you get to page 1.
 
