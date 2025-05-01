@@ -1,0 +1,2 @@
+# What is DMX?
+DMX is a communication standard that is designed to allow for communication of data between lighting fixtures, and lighting consoles. DMX networks are grouped into universes. One DMX universe can contain up to 512 values, called addresses. These address can represent any number between 0, and 255. An address can represent anything. It can represent a value of intensity, or a value of color, or even where a moving head light is pointed. 
