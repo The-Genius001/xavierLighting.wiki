@@ -13,3 +13,6 @@ Many lighting infrastructures now use network standards such as sACN, or ETC NET
 # 16 bit communication
 Some fixtures such as moving head lights need more fine control than 255 values. For example, a moving head light needs to have precise movement. The solution is to use two 8 bit channels, to produce one 16 bit channel. This increases the amount of values from 255, to 65,535 values. This is something you would program in at the console level.
 
+![image](https://github.com/user-attachments/assets/30c5070f-7a4f-4ab7-a626-6f93f01d62e8)
+
+
