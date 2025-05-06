@@ -9,4 +9,4 @@ For quick start guides, go to the appropriate files (MA, or EOS) to the right >>
 
 ## General
 * [DMX Information](wiki/DMX)
-* [Source 4](wiki/ETC-Source-Four)
+* [Source 4](wiki/ETC-Source-4)
