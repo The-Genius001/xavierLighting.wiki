@@ -12,6 +12,11 @@ The ETC Source 4 fixtures have multible lens options. They include 19º, 26º, 3
 
 ![image](https://github.com/user-attachments/assets/47230ff6-ecc5-4b7e-aec6-f43fe0da058e)
 
+Zoom Lens (All zoom lens's look like this, but may have different ranges of zoom.
+
+![image](https://github.com/user-attachments/assets/8f3d0607-0518-4754-8c71-814b8a5f72cb)
+
+
 Lens comparison
 
 ![image](https://github.com/user-attachments/assets/dcf94919-48e4-4b8b-beca-023a23bf830d)
