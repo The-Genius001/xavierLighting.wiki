@@ -10,3 +10,6 @@ For quick start guides, go to the appropriate files (MA, or EOS) to the right >>
 ## General
 * [DMX Information](wiki/DMX)
 * [Source 4](wiki/ETC-Source-4)
+* [Dimmers](wiki/Dimmers)
+* [Light Positions](wiki/Light-Positions)
+* [Lighting network](wiki/Xavier-PAC-Lighting-Network)
