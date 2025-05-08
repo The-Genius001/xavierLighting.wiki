@@ -31,6 +31,22 @@ The wand will bring up a magic sheet of your choice (we will talk about this lat
 The icon to the right of the wand brings up moving light controls (we will talk about this later)
 The camera takes a screen shot
 The icon of squares shows the pop up keyboard (only on a laptop)
+
+## Red 
+This is the tab window. This window displays the current tab you have open. Its just like a internet browser. Your tabs are located the bottom of the window. To create a new tab, press the plus. Tabs can also be switched and created by holding tab, and typing the tab number.
+
+## Blue
+This section normaly displays the console options, and file write settings. This section can also change if a tab is open that needs to display other information. For example the patch tab changes this to show settings for fixtures. It can always be reset to its default state by pressing the [DISPLAY] key.
+
+## Purple
+This section acts as an extension of you encoders. It allows for selection of many different parameters. Pressing one of the buttons adds that parameter to the command line. This section can also change based on what tab you have open, and can be reset by pressing [DISPLAY].
+
+## White
+This is the command line. It displays what commands you have currently typed in.
+
+## Other 
+The bar inbetween the command line and the purple and blue sections is a direct extension of the encoders, and when pulled up (Press the up arrow on the bar) displays more controls for your encoders.
+
 # Patching IRL
 Heres how to patch a fixture on the EOS board.
 * Step 1, enter the patching menu
