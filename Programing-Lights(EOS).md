@@ -47,6 +47,15 @@ This is the command line. It displays what commands you have currently typed in.
 ## Other 
 The bar inbetween the command line and the purple and blue sections is a direct extension of the encoders, and when pulled up (Press the up arrow on the bar) displays more controls for your encoders.
 
+# Creating a new shofile
+
+Locate "file" in the blue section of the user interface. Press it
+
+Press "New"
+
+Follow the prompts
+
+
 # Patching IRL
 Heres how to patch a fixture on the EOS board.
 * Step 1, enter the patching menu
@@ -55,6 +64,33 @@ Heres how to patch a fixture on the EOS board.
 Your screen should look like this: (the table may or may-not be filled out, but don't worry about that)
 
 <img width="1728" alt="Screenshot 2025-05-06 at 2 52 06 PM" src="https://github.com/user-attachments/assets/91dec6c2-b290-4899-8c0c-33ec74cbf90c" />
+
+Your command line will either say "Patch Address", or "Patch Channel". This tells you what patching mode your in. Channel patching lets you patch channels to addresses. Address patching allows you to patch addresses to channels. These do the same thing, just in different ways. To switch modes, press the [FORMAT] button.
+
+## Patching Channels
+To patch a channel to an address, type the channel number, at, then the address you want the fixture patched to.
+
+## Patching Addresses
+To patch an address to a channel, type the address , then at, then the channel to patch to. This is useful for fixtures with one address, and less useful for fixtures with multiple addresses.
+
+## Patching basics
+Lets patch a basic fixture. Enter the channel mode. If you are not in it, press the [FORMAT] key. Then type "40" (This is the channel number), "at" , and "100" (This is the start address). You have now patched channel 40 as a dimmer fixture going to address 100. A dimmer fixture is a fixture such as a source 4. This fixture has one parameter, intensity. Lets say you have an LED fixture on address 356. You want it to be patched to channel 90. To patch this fixture, type "90", "at", "356" This creates a dimmer fixture at address 356. The problem now is this LED fixture is an ETC Colorsource Spot, which has eight addresses. These addresses are the 8 addresses after its start address, which is 356. This fixture uses addresses 356, 357, 358, 359, 360, 361, 362, 363, 364,
+
+<img width="1725" alt="Screenshot 2025-05-08 at 11 14 42 AM" src="https://github.com/user-attachments/assets/e96eddeb-1658-40a4-9b2f-1bf3306ef124" />
+
+Press the fixture type of the channel. This is located in the image above.
+
+<img width="1725" alt="Screenshot 2025-05-08 at 11 16 00 AM" src="https://github.com/user-attachments/assets/c691b57f-c412-4c5a-afe3-1dd9f598140d" />
+
+Press the search button highlighted in the picture above. (The grid above the button displays the current fixtures in the show you are in.)
+Now type "Colorsource Spot V" Select the fixture with the name. "Colorsource Spot V". Now the board will give you options. Each option is a diffent mode the fixture could be in. A one channel mode would just have intensity. Modes with more channels give you more control over the fixture. In this example, the fixture is in a 8 channel mode, which gives you the most control over the light. Select the 8 channel mode (it is also called direct)
+
+Hit enter.
+
+You have now patched an led fixture which uses more than one address.
+
+
+
 
 
 
