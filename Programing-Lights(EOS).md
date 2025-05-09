@@ -1,5 +1,7 @@
 # Intro
-This is for someone who is completely new to lighting. Good luck.
+This is for someone who is completely new to lighting. Good luck. 
+
+This is for a lighting board such as an ION, if your on a laptop, its almost the same, with a few changes.
 # Concepts to understand
 ## DMX
 DMX is one of the key components to lighting. DMX is grouped into 512 values. Each grouping is called a universe. Some lighting boards have many universes of control, while others have one. Inside each universe is the set of 512 values. These values are called addresses. Each address can represent any type of value. This value could be how bright the light is, or what color.
@@ -88,6 +90,69 @@ Now type "Colorsource Spot V" Select the fixture with the name. "Colorsource Spo
 Hit enter.
 
 You have now patched an led fixture which uses more than one address.
+To exit, hold [TAB], and press 1.
+
+# Controlling lights
+Now that you have lights in your patch, you now need to control your fixtures. 
+
+## Basic lighting control (Intensity only)
+To control lighting intensity select the channel of the fixture you want to control. This can be done by typing the channel you would like to control into the command line. For this example, lets use the LED fixture patched earlier. This fixture is on channel 90. 
+* Type "90" into the command line. 
+* Hit enter.
+ 
+Now you have the fixture selected. 
+This is the same for all channels, just type the channel number, and hit enter.
+
+Now to set the intensity of the light, either;
+
+* type `at [intensity]` (replace intensity with a value of brightness between 0-100)
+
+* use the encoder wheel on the right of the board to bring up the intensity of the fixture.
+
+Congrats, now you have turned on a light.
+
+
+## Multi fixture selections
+Some times you need to select multible fixutres. To do this, use the thru, +, and - keys above the keypad. 
+### THRU
+The [THRU] key allows you to select a group of fixtures in sequental order.
+
+Example: `Chan 1 thru 15`
+This selects channels 1 through 15.
+
+### +
+The [+] key allows for the adition of fixtures to your list.
+
+Example: `Chan 1 + 18`
+
+This selects channels 1 and 18
+
+This command can also be used in conjunction with other selection modifiers. 
+
+Example `Chan 1 thru 5 + 21 thru 25`
+
+This selects channels 1 through 5, and 21 through 25.
+
+### -
+The [-] key can be used to remove fixtures from your selection.
+
+Example:
+`Chan 1 thru 10 - 8`
+
+This selects fixture 1 through 10, but removes 8 from the selection.
+
+## Controlling fixtures with other parameters.
+Lets select channel 90, and bring it up to full intensity.
+The command would look like this:
+
+`Chan 90 at 100'
+
+You might have the light plugged in and set up for this demonstration, but maybe not. If not, the color the light is outputting right now is white. This fixture is an ETC Colorsource Spot V, which has 5 diodes. (RED, GREEN, BLUE, LIME, INDIGO) Unlike your computer monitor, or standard color changing led from amazon, some theatrical lights have extra diodes to fill in gaps in the color spectrum. This allows for more control over color output, and more color in areas where other fixtures would not be able to produce color. 
+
+Lets say that you want to to be a deep red. To do this, press the button [COLOR] near the encoders. Now on your encoder screen , and on your main screen (right above the command line), the color selection will be visible.  Now on the encoders you will have the colors Red, Lime, Green, Blue, and if you press the [COLOR] key again, Indigo. To get a deep red, use the encoders to bring down every value except the red value. Now the color output of the fixture is a red.
+
+Other fixtures use the page sections of the encoders, such as form, focus, image, and shutter. Most of these are for moving lights.
+
 
 
 
