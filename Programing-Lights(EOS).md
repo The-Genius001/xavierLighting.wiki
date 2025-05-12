@@ -49,6 +49,18 @@ This is the command line. It displays what commands you have currently typed in.
 ## Other 
 The bar inbetween the command line and the purple and blue sections is a direct extension of the encoders, and when pulled up (Press the up arrow on the bar) displays more controls for your encoders.
 
+
+# Eos things to know
+Here are a couple things to know before you start learning EOS
+## Sneak
+This allows for channels do be released from the programer (reset to there default state)
+To do this, press [SNEAK] and hit enter.
+## Clear
+The [CLEAR] key allows for the command line to be cleared.
+
+* [SHIFT] [CLEAR] will clear the whole command line
+* [CLEAR], its like the backspace or delete key on a keyboard.
+
 # Creating a new shofile
 
 Locate "file" in the blue section of the user interface. Press it
@@ -152,6 +164,30 @@ You might have the light plugged in and set up for this demonstration, but maybe
 Lets say that you want to to be a deep red. To do this, press the button [COLOR] near the encoders. Now on your encoder screen , and on your main screen (right above the command line), the color selection will be visible.  Now on the encoders you will have the colors Red, Lime, Green, Blue, and if you press the [COLOR] key again, Indigo. To get a deep red, use the encoders to bring down every value except the red value. Now the color output of the fixture is a red.
 
 Other fixtures use the page sections of the encoders, such as form, focus, image, and shutter. Most of these are for moving lights.
+
+## Recording to cues
+Now that you have data in the programer, its time to write this data to a cue. To do this, set a fixture to a value so that the progamer has data to write.
+
+## Tracking and non-tracking
+Lighting consoles have two kinds of modes, tracking and non tracking. Tracking consoles will only change a value in a cue when you tell it. For example, if a fixture in cue 1 is at 100, it will not be set to its default value (which is 0) unlsess you tell it to be at 0. So in cue 2, even though you did not write this fixture to 100, it will be at 100, until you tell it otherwise. This is the most common type of programing. Non tracking consoles (also called cue only) will not track data through cues. If you write a fixture at 100 in the first cue, and do not write it in the next, it will be at 0.
+
+Tracking cues (The grey values were not stored, but carried through the cue)
+
+![image](https://github.com/user-attachments/assets/cfa5ab17-e99d-4705-9d93-df1f8703f3f2)
+
+In a non-tracking cue the grey values would be zero.
+
+In EOS, the default record mode is tracking, but it can be set to non tracking (Called cue only in EOS) by pressing [CUEONLY - TRACK]. This will switch the default mode of tracking to cue only which will result in values from this cue being non tracking.
+
+## How to Record cue
+* Build your cue by setting fixtures to values you would like to record.
+
+* Press [RECORD ONLY] / [RECORD] (Record only will only record the fixtures you have selected (Yellow border), while Record will record every fixture in the patch.
+
+* now you have writen a cue, keep in mind this is tracking, so unless you tell the board to turn off a light, it will not.
+
+* Now you keep creating scenes and write them cues.
+
 
 
 
