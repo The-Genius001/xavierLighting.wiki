@@ -37,6 +37,8 @@ In the bottom middle of the screen is the current page you are on. It should loo
 
 ## Shutting down the board:
 
+* bring down the grandmaster.
+
 * To shut down the board, turn the power switch to off. (Located on the back left of the board)
 
 * Thats it.
