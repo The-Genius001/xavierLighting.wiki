@@ -8,7 +8,11 @@
 
 * Thats it
 
+A macro is run when the console turns on. This macro turns on the power for all fixtures that require power.
+
 ## Turning off the console
+
+* Run macro 102 (which turns off the power for fixtures) by holding [MACRO] and typing `102`
 
 * Locate the "Turn off console" menu on the touch screen monitor
 
